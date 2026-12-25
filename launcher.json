@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "id": "whatmakesakiller",
+  "name": "What Makes a Killer?",
+  "type": "app",
+  "author": "Hunter",
+  "description": "Serial killers around the world on one globe: 41 full case files with maps of where people were last seen and found, and 1,845 short entries.",
+  "asset": "_x64-setup.exe",
+  "installArgs": [
+    "/S"
+  ],
+  "detectName": "What Makes a Killer",
+  "icon": "icon.png",
+  "category": "Apps"
+}

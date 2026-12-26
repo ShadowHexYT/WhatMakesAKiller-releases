@@ -4,7 +4,7 @@
   "name": "What Makes a Killer?",
   "type": "app",
   "author": "Hunter",
-  "description": "Serial killers around the world on one globe: 41 full case files with maps of where people were last seen and found, and 1,845 short entries.",
+  "description": "Serial killers around the world on one globe: 57 full case files with maps, pictures, documentaries and how they were caught, 102 unsolved cases, and 1,828 short entries.",
   "asset": "_x64-setup.exe",
   "installArgs": [
     "/S"
